@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Products - ShopEase</title>
+
+    <!-- Bootstrap -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Google Font -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"> ShopEase </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center gap-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Home </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="products.html"> Products </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link cart-icon" href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span class="cart-count"> 8 </span>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="btn btn-success rounded-pill px-4" href="login.html">
+                Sign In
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="btn btn-primary rounded-pill px-4" href="signup.html">
+                Sign Up
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Products Hero -->
+
+    <section class="products-hero">
+      <div class="container text-center">
+        <h1>Explore Our Premium Products</h1>
+
+        <p>Fashion, Electronics, Accessories & More</p>
+      </div>
+    </section>
+
+    <!-- Search & Filter -->
+
+    <!-- Search & Filter -->
+
+    <section class="search-filter py-5">
+      <div class="container">
+        <div class="search-filter-wrapper">
+          <!-- Search Box -->
+
+          <div class="search-box">
+            <input
+              type="text"
+              class="form-control search-input"
+              placeholder="Search products..."
+            />
+          </div>
+
+          <!-- Filter Buttons -->
+
+          <div class="filter-buttons">
+            <button class="filter-btn active">All</button>
+
+            <button class="filter-btn">Fashion</button>
+
+            <button class="filter-btn">Electronics</button>
+
+            <button class="filter-btn">Shoes</button>
+
+            <button class="filter-btn">Accessories</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products -->
+
+    <section class="products-section pb-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <!-- Product 1 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <!-- Badge -->
+
+              <span class="badge-sale"> -30% </span>
+
+              <!-- Wishlist -->
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <!-- Product Image -->
+
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                alt=""
+              />
+
+              <!-- Product Content -->
+
+              <div class="product-content">
+                <!-- Category -->
+
+                <span class="product-category"> Shoes </span>
+
+                <!-- Product Name -->
+
+                <h5>Nike Air Sneakers</h5>
+
+                <!-- Rating -->
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+
+                  <span> (4.5) </span>
+                </div>
+
+                <!-- Description -->
+
+                <p class="product-description">
+                  Premium quality running shoes with soft cushioning and modern
+                  stylish design.
+                </p>
+
+                <!-- Stock -->
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  18 Items In Stock
+                </p>
+
+                <!-- Price -->
+
+                <div class="price-box">
+                  <span class="new-price"> ₹2,999 </span>
+
+                  <span class="old-price"> ₹4,299 </span>
+                </div>
+
+                <!-- Button -->
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> New </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8SGVhZHNldHxlbnwwfHwwfHx8MA%3D%3D"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Electronics </span>
+
+                <h5>Wireless Headphones</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (4.0) </span>
+                </div>
+
+                <p class="product-description">
+                  Noise cancellation wireless headphones with premium sound
+                  quality.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  10 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹1,999 </span>
+
+                  <span class="old-price"> ₹2,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Hot </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Accessories </span>
+
+                <h5>Smart Watch</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+
+                  <span> (5.0) </span>
+                </div>
+
+                <p class="product-description">
+                  Stylish smart watch with fitness tracking and premium
+                  features.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  7 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹3,499 </span>
+
+                  <span class="old-price"> ₹4,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Trend </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Fashion </span>
+
+                <h5>Premium T-Shirt</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (3.5) </span>
+                </div>
+
+                <p class="product-description">
+                  Comfortable cotton t-shirt with premium fabric and modern fit.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  25 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹999 </span>
+
+                  <span class="old-price"> ₹1,499 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> New </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1710023038502-ba80a70a9f53?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aVBob25lJTIwMTUlMjBQcm98ZW58MHx8MHx8fDA%3D"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Electronics </span>
+
+                <h5>iPhone 15 Pro</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+
+                  <span> (4.8) </span>
+                </div>
+
+                <p class="product-description">
+                  Premium smartphone with advanced camera system and A17
+                  processor.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  12 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹1,19,999 </span>
+
+                  <span class="old-price"> ₹1,29,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Sale </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8SGVhZHNldHxlbnwwfHwwfHx8MA%3D%3D"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Electronics </span>
+
+                <h5>Wireless Headphones</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (4.0) </span>
+                </div>
+
+                <p class="product-description">
+                  Noise cancellation headphones with deep bass and long battery
+                  life.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  18 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹2,499 </span>
+
+                  <span class="old-price"> ₹3,299 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Hot </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://plus.unsplash.com/premium_photo-1712764121254-d9867c694b81?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8U21hcnQlMjBXYXRjaHxlbnwwfHwwfHx8MA%3D%3D"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Accessories </span>
+
+                <h5>Smart Watch</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+
+                  <span> (5.0) </span>
+                </div>
+
+                <p class="product-description">
+                  Stylish smartwatch with fitness tracking and AMOLED display.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  20 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹4,999 </span>
+
+                  <span class="old-price"> ₹6,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Sale </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Shoes </span>
+
+                <h5>Running Shoes</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+
+                  <span> (4.6) </span>
+                </div>
+
+                <p class="product-description">
+                  Lightweight running shoes designed for comfort and
+                  performance.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  30 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹3,299 </span>
+
+                  <span class="old-price"> ₹4,299 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Trend </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1546868871-7041f2a55e12"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Accessories </span>
+
+                <h5>Luxury Watch</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (4.4) </span>
+                </div>
+
+                <p class="product-description">
+                  Elegant luxury watch crafted with stainless steel finish.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  15 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹5,999 </span>
+
+                  <span class="old-price"> ₹7,499 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 10 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> New </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1527631615371-98cbbff5125a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8U3R5bGlzaCUyMEJhY2twYWNrfGVufDB8fDB8fHww"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Fashion </span>
+
+                <h5>Stylish Backpack</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (4.1) </span>
+                </div>
+
+                <p class="product-description">
+                  Modern backpack with spacious storage and premium material.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  14 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹2,199 </span>
+
+                  <span class="old-price"> ₹2,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 11 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> Hot </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1491553895911-0055eca6402d"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Shoes </span>
+
+                <h5>Sport Sneakers</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+
+                  <span> (4.7) </span>
+                </div>
+
+                <p class="product-description">
+                  Trendy sneakers with lightweight sole and premium sporty
+                  design.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  22 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹4,499 </span>
+
+                  <span class="old-price"> ₹5,999 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 12 -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <span class="badge-sale"> New </span>
+
+              <div class="wishlist-icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+                alt=""
+              />
+
+              <div class="product-content">
+                <span class="product-category"> Fashion </span>
+
+                <h5>Casual Hoodie</h5>
+
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+
+                  <span> (4.2) </span>
+                </div>
+
+                <p class="product-description">
+                  Comfortable oversized hoodie with premium soft cotton fabric.
+                </p>
+
+                <p class="stock in-stock">
+                  <i class="fa-solid fa-circle-check"></i>
+
+                  17 Items In Stock
+                </p>
+
+                <div class="price-box">
+                  <span class="new-price"> ₹1,899 </span>
+
+                  <span class="old-price"> ₹2,699 </span>
+                </div>
+
+                <button class="product-btn">Add To Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="real-footer">
+      <div class="container">
+        <!-- Top Links -->
+        <div class="footer-top">
+          <div class="footer-col">
+            <h5>Get to Know Us</h5>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press Releases</a>
+            <a href="#">ShopEase Science</a>
+          </div>
+
+          <div class="footer-col">
+            <h5>Connect with Us</h5>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+          </div>
+
+          <div class="footer-col">
+            <h5>Make Money with Us</h5>
+            <a href="#">Sell on ShopEase</a>
+            <a href="#">Affiliate Program</a>
+            <a href="#">Advertise Your Products</a>
+          </div>
+
+          <div class="footer-col">
+            <h5>Let Us Help You</h5>
+            <a href="#">Your Account</a>
+            <a href="#">Returns Centre</a>
+            <a href="#">Help</a>
+            <a href="#">Shipping</a>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          <div class="brand">ShopEase</div>
+
+          <div class="copyright">© 2026 ShopEase.com | All Rights Reserved</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
