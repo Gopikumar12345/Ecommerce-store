@@ -135,6 +135,40 @@ body {
   transform: translateY(-5px);
 }
 
+/* =========================
+   HERO SECTION FIX (MOBILE)
+========================= */
+
+.products-hero {
+  padding: 220px 0 130px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+   MOBILE FIX (HOME ONLY)
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 85vh;
+    padding-top: 90px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+}
 /* Glass Box */
 
 .glass-box {
